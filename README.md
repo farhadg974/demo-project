@@ -16,3 +16,12 @@ cd frontend && npm install && npm run dev
 ```
 
 Then open http://localhost:5173
+
+### Pointing the frontend at a different backend port
+
+The backend port is configurable at startup (`PORT=5000 npm run dev` in `backend/`).
+To match, tell the frontend which port to proxy `/api` to:
+
+```
+BACKEND_PORT=5000 npm run dev
+```

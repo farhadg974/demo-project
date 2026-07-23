@@ -25,3 +25,24 @@ To match, tell the frontend which port to proxy `/api` to:
 ```
 BACKEND_PORT=5000 npm run dev
 ```
+
+### Running the frontend on a different port
+
+Vite supports this natively via `--port`:
+
+```
+npm run dev -- --port 5180
+```
+
+Both can be combined:
+
+```
+BACKEND_PORT=5000 npm run dev -- --port 5180
+```
+
+## webmux
+
+See `.webmux.yaml` for the webmux profiles:
+
+- `slim` — just the agent pane
+- `full` — agent + backend + frontend panes, with the frontend automatically pointed at the backend's assigned port

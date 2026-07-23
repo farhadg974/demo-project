@@ -61,7 +61,12 @@ export default function App() {
             <span style={{ flex: 1, textDecoration: todo.done ? "line-through" : "none" }}>
               {todo.text}
             </span>
-            <button onClick={() => deleteTodo(todo.id)}>Delete</button>
+            <button
+              onClick={() => deleteTodo(todo.id)}
+              style={{ color: "white", backgroundColor: "red", border: "none", padding: "6px 10px" }}
+            >
+              Delete
+            </button>
           </li>
         ))}
       </ul>

@@ -50,12 +50,12 @@ profiles:
         kind: command
         split: right
         workingDir: backend
-        command: PORT=${BACKEND_PORT:-4000} npm run dev
+        command: npm install && PORT=${BACKEND_PORT:-4000} npm run dev
       - id: frontend
         kind: command
         split: bottom
         workingDir: frontend
-        command: BACKEND_PORT=${BACKEND_PORT:-4000} npm run dev -- --port ${FRONTEND_PORT:-5173} --host 0.0.0.0
+        command: npm install && BACKEND_PORT=${BACKEND_PORT:-4000} npm run dev -- --port ${FRONTEND_PORT:-5173} --host 0.0.0.0
 
 integrations:
   linear:
